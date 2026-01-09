@@ -1,1 +1,0 @@
-# API-for-a-conflict-monitoring-platform
