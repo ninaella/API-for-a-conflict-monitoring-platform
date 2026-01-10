@@ -40,7 +40,7 @@ uvicorn app.main:app --reload
 
 ## Tech Stack
 
-- **FastAPI** - Modern, fast web framework
+- **FastAPI** - Python web framework
 - **SQLAlchemy** - SQL toolkit and ORM
 - **SQLite** - Lightweight database (easily switchable to PostgreSQL)
 - **JWT (python-jose)** - JSON Web Tokens for authentication
@@ -264,7 +264,6 @@ Server-side error.
 }
 ```
 
-
 ## Authentication Flow
 
 1. Register a new user via `/auth/register`
@@ -387,9 +386,9 @@ conflict-api/
 ├── load_data.py             # CSV data loader script
 ├── create_admin.py          # Admin user creation script
 ├── requirements.txt         # Python dependencies
-├── .env                     # Environment variables
-├── .gitignore              # Git ignore file
-└── README.md               # This file
+├── .env.example             # Environment template
+├── .gitignore               # Git ignore file
+└── README.md                # This file
 ```
 
 ## Deployment
