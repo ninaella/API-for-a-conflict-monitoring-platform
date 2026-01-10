@@ -57,7 +57,7 @@ uvicorn app.main:app --reload
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ninaella/API-for-a-conflict-monitoring-platform.git
 cd conflict-api
 ```
 
