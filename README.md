@@ -264,15 +264,6 @@ Server-side error.
 }
 ```
 
-**Note:** Check server logs for details.
-```
-
----
-
-## Optional: Streamline If You Want
-
-If you feel it's too long, you can simplify by:
-
 
 ## Authentication Flow
 
